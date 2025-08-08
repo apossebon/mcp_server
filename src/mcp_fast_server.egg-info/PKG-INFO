@@ -1,0 +1,28 @@
+Metadata-Version: 2.4
+Name: mcp-fast-server
+Version: 0.1.0
+Summary: MCP Server built with FastMCP providing 'search' and 'fetch_content' tools
+Author: Your Name
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: fastmcp>=0.1.0
+Requires-Dist: httpx>=0.27
+Requires-Dist: duckduckgo-search>=6.3.5
+Requires-Dist: trafilatura>=1.12.0
+
+MCP Fast Server
+
+Tools:
+- search(query, max_results=5): DuckDuckGo web search
+- fetch_content(url, timeout_seconds=15.0): Fetch URL and extract readable text
+
+Setup (uv):
+  cd /Volumes/SSDt7/workspace/projects/portfolio/mcp_server
+  uv sync
+
+Run:
+  uv run mcp-fast-server
+
+Configure your MCP client to start `uv run mcp-fast-server` via stdio.
+
+

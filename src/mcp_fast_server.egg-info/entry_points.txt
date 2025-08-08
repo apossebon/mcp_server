@@ -1,0 +1,2 @@
+[console_scripts]
+mcp-fast-server = mcp_fast_server.server:main

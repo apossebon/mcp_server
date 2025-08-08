@@ -1,0 +1,28 @@
+{
+  "name": "mcp_server",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": ".."
+  },
+  "workspaceMount": "source=${localWorkspaceFolder},target=/app,type=bind",
+  "workspaceFolder": "/app",
+  "remoteUser": "root",
+  "containerEnv": {
+    "PYTHONPATH": "/app/src"
+  },
+  "postCreateCommand": "uv sync",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance"
+      ],
+      "settings": {
+        "python.defaultInterpreterPath": "/app/.venv/bin/python",
+        "python.venvPath": "/app/.venv"
+      }
+    }
+  }
+}
+
+

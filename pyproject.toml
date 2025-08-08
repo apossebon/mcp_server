@@ -1,0 +1,32 @@
+[project]
+name = "mcp-fast-server"
+version = "0.1.0"
+description = "MCP Server built with FastMCP providing 'search' and 'fetch_content' tools"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Your Name" }
+]
+dependencies = [
+  "fastmcp>=0.1.0",
+  "httpx>=0.27",
+  "duckduckgo-search>=6.3.5",
+  "trafilatura>=1.12.0"
+]
+
+[project.scripts]
+mcp-fast-server = "mcp_fast_server.server:main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["mcp_fast_server*"]
+exclude = []
+
+
